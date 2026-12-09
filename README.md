@@ -1,6 +1,5 @@
 - 👋 Hi, I’m Miguel
-- 👀 I’m interested in Software Engineering/CyberSecurity
-- 🌱 I’m currently learning Code
+- 👀 I’m interested in Software Engineering/CyberSecurity/Data Analysis
 - 💞️ I’m looking to collaborate on Anything
 - 📫 How to reach me +17863026463/ mjburelo@gmail.com
 - 😄 Pronouns: He/Him
